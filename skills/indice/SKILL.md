@@ -11,16 +11,6 @@ description: "Índice de los 89 formularios de Salario, movilidad y condiciones 
 
 Para las condiciones del contrato: salario, nóminas, pluses, anticipos y préstamos al trabajador, movilidad funcional y geográfica, traslados y desplazamientos, modificación sustancial de condiciones (individual y colectiva, con su periodo de consultas) y sucesión de empresa.
 
-## Cómo se usa
-
-Cuéntale a Claude qué documento necesitas y para qué caso. Esta skill busca en la lista de abajo el formulario que mejor encaja (por tipo de documento y por su nombre) y lo abre. Si hay dos o tres que encajan, te los propone para que elijas.
-
-Ejemplos de petición:
-
-- «Comunicación de traslado por movilidad geográfica»
-- «Acta de apertura del periodo de consultas por modificación sustancial colectiva»
-- «Contrato de préstamo de la empresa a un trabajador»
-
 ## Instrucciones para Claude
 
 ### Paso 0: Jurisprudenciator en esta skill (obligatorio)
@@ -46,11 +36,11 @@ Cita solo lo que devuelva Jurisprudenciator (artículo vigente, ECLI o ROJ, dato
 
 ### Cómo elegir
 
-Busca por tipo de documento y por nombre. Cada formulario es una skill de este plugin (`/formularios-salario-y-condiciones-de-trabajo:<skill>`). Si dudas entre dos, elige el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md`.
+Busca por tipo de documento y por nombre. Cada formulario es una skill de este plugin (`/formularios-salario-y-condiciones-de-trabajo:<skill>`). Si dudas entre dos, elige el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md` y el procedimiento obligatorio de todos los formularios, en `procedimiento.md` (ambos en esta carpeta).
 
 ### Cómo usar el formulario elegido
 
-Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (puede pasar cuando hay muchas skills instaladas), lee directamente su fichero `SKILL.md`: está en la carpeta hermana de esta (`../<skill>/SKILL.md`). Síguelo igual que si la hubieras invocado: el formulario que se rellena está en `../<skill>/assets/formulario.md` y la guía del tema es el `marco.md` de esta carpeta.
+Invoca su skill. Si no aparece en tu lista de skills disponibles, lee directamente `../<skill>/SKILL.md` y síguelo igual: el formulario está en `../<skill>/assets/formulario.md`.
 
 ### Demandas, peticiones y solicitudes iniciales (3)
 
@@ -59,7 +49,6 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 | LAB-0143 | Demanda de traslado por violencia de género, sexual o terrorismo, salud o traslado del cónyuge | `demanda-traslado-violencia-genero-sexual-terrorismo-lab-0143` |
 | LAB-0170 | Demanda reclamando la diferencia salarial por hacer funciones de categoría superior | `demanda-reclamando-diferencia-salarial-hacer-funciones-lab-0170` |
 | LAB-0186 | Demanda del trabajador que impugna la modificación sustancial de sus condiciones de trabajo | `demanda-trabajador-impugna-modificacion-sustancial-lab-0186` |
-
 ### Contratos, pactos y cláusulas (12)
 
 | Código | Formulario | Skill |
@@ -76,7 +65,6 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 | LAB-0218 | Pacto sobre la estructura del salario del trabajador | `pacto-sobre-estructura-salario-trabajador-lab-0218` |
 | LAB-0219 | Pacto que declara consolidables los complementos salariales | `pacto-declara-consolidables-complementos-salariales-lab-0219` |
 | LAB-0220 | Pacto para compensar con descansos la retribución del trabajo nocturno | `pacto-compensar-descansos-retribucion-trabajo-nocturno-lab-0220` |
-
 ### Estatutos, actas, certificaciones y escrituras (9)
 
 | Código | Formulario | Skill |
@@ -90,7 +78,6 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 | LAB-0213 | Acta de reunión del periodo de consultas por movilidad geográfica | `acta-reunion-periodo-consultas-movilidad-geografica-lab-0213` |
 | LAB-0214 | Acta de cierre del periodo de consultas por movilidad geográfica | `acta-cierre-periodo-consultas-movilidad-geografica-lab-0214` |
 | LAB-0228 | Acta de reunión de consultas sobre modificación sustancial que convoca la siguiente sesión | `acta-reunion-consultas-sobre-modificacion-sustancial-lab-0228` |
-
 ### Comunicaciones, requerimientos y cartas (26)
 
 | Código | Formulario | Skill |
@@ -121,7 +108,6 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 | LAB-0223 | Comunicación a la autoridad laboral de la postura final de las partes sobre la movilidad geográfica | `comunicacion-autoridad-laboral-postura-final-partes-lab-0223` |
 | LAB-0229 | Requerimiento a la subcontratista para que justifique el pago de salarios y cotizaciones | `requerimiento-subcontratista-justifique-pago-salarios-lab-0229` |
 | LAB-0231 | Requerimiento al nuevo empresario para que cumpla las obligaciones anteriores a la transmisión | `requerimiento-nuevo-empresario-cumpla-obligaciones-lab-0231` |
-
 ### Escritos de trámite y otros (39)
 
 | Código | Formulario | Skill |
